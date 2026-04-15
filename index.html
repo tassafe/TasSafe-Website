@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TasSafe - Professional plant and equipment risk assessments across Tasmania. Independent inspections for excavators, bobcats, cranes and mobile machinery. Statewide coverage from Devonport, Launceston and Hobart.">
+    <meta name="keywords" content="plant risk assessment Tasmania, equipment inspection Tasmania, mobile plant inspection, excavator inspection, compliance inspection, WorkSafe Tasmania, TasSafe">
+    <meta name="author" content="TasSafe">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="TasSafe | Professional Plant & Equipment Risk Assessments">
+    <meta property="og:description" content="Statewide plant and equipment risk assessments meeting Australian standards. Serving Devonport, Launceston, and Hobart.">
+    <meta property="og:type" content="business.business">
+    <meta property="og:url" content="https://tassafe.com">
+    <link rel="canonical" href="https://tassafe.com">
+    
+    <title>TasSafe | Professional Plant & Equipment Risk Assessments Tasmania</title>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', sans-serif;
+            line-height: 1.6;
+            color: #222;
+            background: #ffffff;
+        }
+
+        /* Header & Navigation */
+        header {
+            background: #ff6b35;
+            padding: 1.5rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 40px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .logo-img {
+            width: 60px;
+            height: 60px;
+            object-fit: contain;
+        }
+
+        .logo-text {
+            font-size: 1.4rem;
+            font-weight: 700;
+            letter-spacing: -0.3px;
+            color: #000;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 3rem;
+        }
+
+        .nav-links a {
+            color: #000;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: opacity 0.3s;
+        }
+
+        .nav-links a:hover {
+            opacity: 0.7;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0.3) 100%),
+                        url('TS1---0cbffa75-a2f1-4f16-89cc-c76c2329e23a.png') center/cover no-repeat;
+            color: white;
+            padding: 10rem 0;
+            text-align: center;
+            min-height: 600px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            padding: 0 40px;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 1.5rem;
+            line-height: 1.1;
+            font-weight: 800;
+            text-shadow: 2px 2px 6px rgba(0,0,0,0.4);
+            letter-spacing: -1px;
+        }
+
+        .hero p {
+            font-size: 1.5rem;
+            margin-bottom: 2.5rem;
+            opacity: 0.95;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+            font-weight: 400;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #ff6b35;
+            color: #000;
+            padding: 1rem 2.5rem;
+            text-decoration: none;
+            border-radius: 3px;
+            font-weight: 700;
+            transition: background 0.3s, transform 0.2s;
+            cursor: pointer;
+            border: none;
+            font-size: 1rem;
+            box-shadow: 0 4px 12px rgba(255, 107, 53, 0.3);
+        }
+
+        .cta-button:hover {
+            background: #e55a25;
+            transform: translateY(-2px);
+        }
+
+        /* Services Section */
+        .services {
+            padding: 6rem 0;
+            background: #ffffff;
+        }
+
+        .section-title {
+            font-size: 3rem;
+            text-align: center;
+            margin-bottom: 4rem;
+            color: #000;
+            font-weight: 800;
+            letter-spacing: -1px;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 4rem;
+        }
+
+        .service-card {
+            background: transparent;
+            padding: 3rem 0;
+            border-top: 3px solid #ff6b35;
+            transition: transform 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .service-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            margin-bottom: 1.5rem;
+            border-radius: 0;
+        }
+
+        .service-card h3 {
+            color: #000;
+            margin-bottom: 1rem;
+            font-size: 1.6rem;
+            font-weight: 700;
+        }
+
+        .service-card p {
+            color: #555;
+            line-height: 1.8;
+            font-size: 1rem;
+        }
+
+        /* About Section */
+        .about {
+            padding: 6rem 0;
+            background: #f7f7f7;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5rem;
+            align-items: center;
+        }
+
+        .about-text h2 {
+            font-size: 3rem;
+            margin-bottom: 2rem;
+            color: #000;
+            font-weight: 800;
+            letter-spacing: -1px;
+        }
+
+        .about-text p {
+            margin-bottom: 1.5rem;
+            color: #555;
+            line-height: 1.8;
+            font-size: 1rem;
+        }
+
+        .about-image {
+            width: 100%;
+            height: 500px;
+            border-radius: 0;
+            object-fit: cover;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+        }
+
+        /* Coverage Section */
+        .coverage {
+            padding: 6rem 0;
+            background: #ffffff;
+        }
+
+        .locations-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 4rem;
+            margin-top: 3rem;
+        }
+
+        .location-card {
+            background: transparent;
+            padding: 2rem 0;
+            border-top: 3px solid #ff6b35;
+            text-align: left;
+            transition: transform 0.3s;
+        }
+
+        .location-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .location-card h3 {
+            color: #000;
+            margin-bottom: 1rem;
+            font-weight: 700;
+            font-size: 1.3rem;
+        }
+
+        .location-card p {
+            color: #555;
+            line-height: 1.7;
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 6rem 0;
+            background: #f7f7f7;
+        }
+
+        .contact h2 {
+            font-size: 3rem;
+            margin-bottom: 3rem;
+            font-weight: 800;
+            letter-spacing: -1px;
+            color: #000;
+        }
+
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5rem;
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            padding: 1rem;
+            border: 1px solid #ddd;
+            border-radius: 3px;
+            font-family: inherit;
+            font-size: 1rem;
+            background: #fff;
+            color: #222;
+        }
+
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            outline: none;
+            border-color: #ff6b35;
+            box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.1);
+        }
+
+        .contact-form textarea {
+            resize: vertical;
+            min-height: 150px;
+        }
+
+        .contact-form button {
+            background: #ff6b35;
+            color: #000;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 3px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background 0.3s;
+            font-size: 1rem;
+        }
+
+        .contact-form button:hover {
+            background: #e55a25;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 3rem;
+        }
+
+        .contact-item h3 {
+            margin-bottom: 0.8rem;
+            color: #000;
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+
+        .contact-item p {
+            opacity: 0.8;
+            font-size: 1rem;
+            color: #555;
+            line-height: 1.7;
+        }
+
+        .contact-item a {
+            color: #ff6b35;
+            text-decoration: none;
+        }
+
+        .contact-item a:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            background: #000;
+            color: #fff;
+            text-align: center;
+            padding: 3rem 0;
+        }
+
+        footer p {
+            margin: 0.5rem 0;
+            font-size: 0.95rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 20px;
+            }
+
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .hero p {
+                font-size: 1.1rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+                margin-bottom: 2.5rem;
+            }
+
+            .nav-links {
+                gap: 1.5rem;
+                font-size: 0.85rem;
+            }
+
+            .about-content,
+            .contact-content {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+
+            .about-image {
+                height: 300px;
+            }
+
+            .locations-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .logo-text {
+                font-size: 1.1rem;
+            }
+
+            .hero {
+                min-height: 400px;
+                padding: 5rem 0;
+            }
+
+            .services,
+            .about,
+            .coverage,
+            .contact {
+                padding: 4rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo-section">
+                    <img src="TasSafe_Icon_Black---17909816-fdfe-452d-b0ff-8aa10e7c1860.png" alt="TasSafe Logo" class="logo-img">
+                    <div class="logo-text">TasSafe</div>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#coverage">Coverage</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" aria-label="Professional plant equipment inspections">
+        <div class="hero-content">
+            <h1>Mobile Plant and Equipment Risk Inspections</h1>
+            <p>Statewide compliance assessments you can trust</p>
+            <a href="#contact" class="cta-button">Get a Quote</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services" aria-label="Our inspection services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-grid">
+                <article class="service-card">
+                    <img src="TS7---4bf16c51-dafa-449b-ae83-5bc7c26f8494.jpg" alt="Plant risk assessment" class="service-image">
+                    <h3>Plant Risk Assessments</h3>
+                    <p>Comprehensive risk assessments for mobile and fixed plant equipment. We identify hazards, evaluate risks, and recommend control measures in accordance with Australian standards (AS4024, AS1418, ISO31000) and WorkSafe Tasmania regulations. Includes detailed reporting with risk matrices and compliance documentation.</p>
+                </article>
+                <article class="service-card">
+                    <img src="TS5---734d17c5-eb5b-47b1-9f9b-6d4782aa18b3.png" alt="Mobile equipment inspection" class="service-image">
+                    <h3>Mobile Equipment Inspections</h3>
+                    <p>Onsite inspections of excavators, bobcats, dozers, cranes, elevated work platforms, telehandlers, and other mobile plant. We assess equipment condition, operational safety, and regulatory compliance. Each inspection includes photographic documentation and a comprehensive professional report.</p>
+                </article>
+                <article class="service-card">
+                    <img src="TS6---c6195b48-ddd6-43f0-90ad-b91d31813bca.png" alt="Annual compliance review" class="service-image">
+                    <h3>Annual Compliance Reviews</h3>
+                    <p>Ongoing compliance monitoring for your equipment fleet. Annual re-assessments ensure your plant continues to operate safely and reliably. We verify that previous controls remain effective, identify any mechanical defects, and confirm no modifications have altered the risk profile. Annual renewals available at 10% discount on initial assessment cost.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about" aria-label="About TasSafe">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About TasSafe</h2>
+                    <p>We are Tasmania's premier independent plant and equipment inspection service. With years of experience in equipment management, compliance, and field operations, we understand the critical importance of safe, reliable plant in your business.</p>
+                    <p>Founded by Juri Megarrity, our team brings hands-on knowledge of mobile plant, earthmoving machinery, and the regulatory landscape. We're committed to providing thorough, unbiased assessments that meet Australian standards and keep your workforce safe.</p>
+                    <p>Our streamlined process means faster turnarounds and detailed, actionable reports. We don't just identify risks—we help you understand and control them effectively.</p>
+                </div>
+                <img src="TS2---80d08a0d-2355-4f7b-8730-95ce94e7265c.png" alt="Professional equipment inspection in progress" class="about-image" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- Coverage Section -->
+    <section id="coverage" class="coverage" aria-label="Service coverage areas">
+        <div class="container">
+            <h2 class="section-title">Statewide Coverage</h2>
+            <div class="locations-grid">
+                <div class="location-card">
+                    <h3>North West Tasmania</h3>
+                    <p>Based in Devonport, our North West inspector provides expert assessments across the North West Coast and West Coast regions.</p>
+                </div>
+                <div class="location-card">
+                    <h3>North East Tasmania</h3>
+                    <p>Our Launceston-based team delivers professional inspections throughout the North East, serving the Tamar Valley and all surrounding areas with local expertise.</p>
+                </div>
+                <div class="location-card">
+                    <h3>Southern Tasmania</h3>
+                    <p>Our Southern Tasmania team provides comprehensive coverage across the greater Hobart region and all Southern districts, with rapid response times and dedicated local expertise.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact" aria-label="Contact us for inspection quotes">
+        <div class="container">
+            <h2>Get in Touch</h2>
+            <div class="contact-content">
+                <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" aria-label="Quote request form">
+                    <input type="text" placeholder="Your Name" required aria-label="Full name">
+                    <input type="email" placeholder="Your Email" required aria-label="Email address">
+                    <input type="tel" placeholder="Your Phone" required aria-label="Phone number">
+                    <textarea placeholder="Tell us about your equipment or inspection needs..." required aria-label="Message"></textarea>
+                    <button type="submit">Request a Quote</button>
+                </form>
+                <address class="contact-info">
+                    <div class="contact-item">
+                        <h3>Phone</h3>
+                        <p><a href="tel:+61460815995">0460 815 995</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Email</h3>
+                        <p><a href="mailto:info@tassafe.com.au">info@tassafe.com.au</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Service Area</h3>
+                        <p>Devonport, Launceston, Hobart &amp; all of Tasmania</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Hours</h3>
+                        <p>Contact us for inspection scheduling and quote requests</p>
+                    </div>
+                </address>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 TasSafe. All rights reserved.</p>
+            <p>ABN: 51 685 341 459 | WorkSafe Tasmania Compliant</p>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
